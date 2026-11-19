@@ -15,7 +15,7 @@
 
 - 📫 How to reach me **tkim363@uwo.ca**
 
-- ⚡ Fun fact **🪖 currently serving in S.Korea (social services)**
+- ⚡ Fun fact **🪖 currently serving in S.Korea **
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
